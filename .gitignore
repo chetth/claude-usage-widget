@@ -1,0 +1,48 @@
+# Build output
+build/
+.build/
+DerivedData/
+*.dSYM/
+*.dSYM.zip
+*.xcresult/
+*.xcarchive/
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors and local tooling
+.vscode/
+.idea/
+*.swp
+*~
+.claude/settings.local.json
+
+# Secrets and signing material: never commit
+.env
+.env.*
+!.env.example
+*.p12
+*.cer
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+.mcp.json
+
+# Runtime data written by the app (usage snapshot) and ad-hoc test output
+usage.json
+*.log
